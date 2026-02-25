@@ -256,17 +256,6 @@ docker-compose down -v
 3. Use `http://localhost:8080` as the base URL (API Gateway)
 4. Test each endpoint through the gateway
 
-## 🎯 Minimum Requirements Met
-
-✅ All 4 services running on specified ports (8080-8083)
-✅ API Gateway routing to all microservices
-✅ All required REST endpoints implemented
-✅ Dockerized applications ready for deployment
-✅ docker-compose.yml for easy orchestration
-✅ In-memory data storage for items, orders, and payments
-✅ Proper error handling (404 for not found)
-✅ Clean, minimal code without over-engineering
-
 ## 📚 Learning Outcomes
 
 This project demonstrates:
@@ -279,13 +268,6 @@ This project demonstrates:
 - RESTful API design
 - Cross-service communication patterns
 - Containerized application deployment
-
-## 🔗 References
-
-- [Spring Boot Documentation](https://spring.io/projects/spring-boot)
-- [Spring Cloud Gateway](https://spring.io/projects/spring-cloud-gateway)
-- [Docker Documentation](https://docs.docker.com/)
-- [SE4010 Lab Requirements](./Microservices_Lab_2026.pdf)
 
 ---
 

@@ -1,21 +1,21 @@
 package com.example.itemservice;
 
 public class Item {
-    private int id;
+    private Integer id;
     private String name;
 
     public Item() {}
 
-    public Item(int id, String name) {
+    public Item(Integer id, String name) {
         this.id = id;
         this.name = name;
     }
 
-    public int getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 

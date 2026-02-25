@@ -1,15 +1,15 @@
 package com.example.orderservice;
 
 public class Order {
-    private int id;
+    private Integer id;
     private String item;
-    private int quantity;
+    private Integer quantity;
     private String customerId;
     private String status;
 
     public Order() {}
 
-    public Order(int id, String item, int quantity, String customerId, String status) {
+    public Order(Integer id, String item, Integer quantity, String customerId, String status) {
         this.id = id;
         this.item = item;
         this.quantity = quantity;
@@ -17,11 +17,11 @@ public class Order {
         this.status = status;
     }
 
-    public int getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 
@@ -33,11 +33,11 @@ public class Order {
         this.item = item;
     }
 
-    public int getQuantity() {
+    public Integer getQuantity() {
         return quantity;
     }
 
-    public void setQuantity(int quantity) {
+    public void setQuantity(Integer quantity) {
         this.quantity = quantity;
     }
 

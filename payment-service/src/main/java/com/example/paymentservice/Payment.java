@@ -1,15 +1,15 @@
 package com.example.paymentservice;
 
 public class Payment {
-    private int id;
-    private int orderId;
+    private Integer id;
+    private Integer orderId;
     private double amount;
     private String method;
     private String status;
 
     public Payment() {}
 
-    public Payment(int id, int orderId, double amount, String method, String status) {
+    public Payment(Integer id, Integer orderId, double amount, String method, String status) {
         this.id = id;
         this.orderId = orderId;
         this.amount = amount;
@@ -17,19 +17,19 @@ public class Payment {
         this.status = status;
     }
 
-    public int getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 
-    public int getOrderId() {
+    public Integer getOrderId() {
         return orderId;
     }
 
-    public void setOrderId(int orderId) {
+    public void setOrderId(Integer orderId) {
         this.orderId = orderId;
     }
 
